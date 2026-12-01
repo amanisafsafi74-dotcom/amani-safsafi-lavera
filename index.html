@@ -1,0 +1,729 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LAVERA - Boutique d'accessoires, sacs, lunettes et bijoux en Tunisie.">
+    <title>LAVERA | Accessories & Style</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="controles.js" defer></script>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+    <div class="logo">
+        <h1>LAVERA<span>.</span></h1>
+        <p>ACCESSORIES & STYLE</p>
+    </div>
+
+    <nav class="navbar">
+        <a href="#home">Accueil</a>
+        <a href="#categories">Catégories</a>
+        <a href="#products">Nos articles</a>
+        <a href="#offers">Promotions</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <button class="account-btn" id="openAccount">♙ Mon compte</button>
+        <button class="cart-icon" id="cartToggle">
+            🛍️ <span id="cartCount">0</span>
+        </button>
+    </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="hero-label">NEW COLLECTION 2026</span>
+        <h2>Les détails qui font <span>la différence.</span></h2>
+        <p>
+            Découvrez LAVERA, votre boutique d'accessoires
+            pour un style élégant, moderne et unique.
+        </p>
+        <a href="#products" class="hero-btn">Découvrir la collection</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="hero.jpg" alt="Collection LAVERA">
+    </div>
+</section>
+
+<!-- ================= ADVANTAGES ================= -->
+<section class="advantages">
+    <div class="advantage">
+        <span>🚚</span>
+        <h3>Livraison disponible</h3>
+        <p>Dans toute la Tunisie</p>
+    </div>
+
+    <div class="advantage">
+        <span>💎</span>
+        <h3>Style & qualité</h3>
+        <p>Des accessoires tendance</p>
+    </div>
+
+    <div class="advantage">
+        <span>💳</span>
+        <h3>Paiement flexible</h3>
+        <p>Carte bancaire ou espèces</p>
+    </div>
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+<section class="categories-section" id="categories">
+    <div class="section-heading">
+        <span>EXPLOREZ LAVERA</span>
+        <h2>Nos catégories</h2>
+        <p>Trouvez les accessoires qui vous ressemblent.</p>
+    </div>
+
+    <div class="categories-grid">
+        <a href="#products" class="category-card" data-category="portefeuilles">
+            <img src="categorie.jpg" alt="Portefeuilles">
+            <h3>Portefeuilles</h3>
+        </a>
+
+        <a href="#products" class="category-card" data-category="handbags">
+            <img src="sac1.jpg" alt="Handbags">
+            <h3>Handbags</h3>
+        </a>
+
+        <a href="#products" class="category-card" data-category="lunettes">
+            <img src="lunette1.jpg" alt="Lunettes">
+            <h3>Lunettes de soleil</h3>
+        </a>
+
+        <a href="#products" class="category-card" data-category="cheveux">
+            <img src="exchev1.jpg" alt="Accessoires cheveux">
+            <h3>Accessoires cheveux</h3>
+        </a>
+
+        <a href="#products" class="category-card" data-category="bijoux">
+            <img src="exmain1.jpg" alt="Bijoux">
+            <h3>Bijoux</h3>
+        </a>
+
+        <a href="#products" class="category-card" data-category="foulards">
+            <img src="sacmain1.jpg" alt="Foulards">
+            <h3>Écharpes & Foulards</h3>
+        </a>
+
+        <a href="#products" class="category-card" data-category="ceintures">
+            <img src="seb1.jpg" alt="Ceintures">
+            <h3>Ceintures</h3>
+        </a>
+
+        <a href="#products" class="category-card" data-category="montres">
+            <img src="chel1.jpg" alt="Montres">
+            <h3>Montres</h3>
+        </a>
+    </div>
+</section>
+
+<!-- ================= PRODUCTS ================= -->
+<main class="products-section" id="products">
+    <div class="section-heading">
+        <span>NOTRE BOUTIQUE</span>
+        <h2>Découvrez nos articles</h2>
+        <p>35 articles sélectionnés pour votre style.</p>
+    </div>
+
+    <div class="product-tools">
+        <input type="search" id="searchInput" placeholder="Rechercher un article...">
+
+        <select id="categoryFilter">
+            <option value="all">Toutes les catégories</option>
+            <option value="portefeuilles">Portefeuilles</option>
+            <option value="handbags">Handbags</option>
+            <option value="lunettes">Lunettes de soleil</option>
+            <option value="cheveux">Accessoires cheveux</option>
+            <option value="bijoux">Bijoux</option>
+            <option value="foulards">Écharpes & Foulards</option>
+            <option value="ceintures">Ceintures</option>
+            <option value="montres">Montres</option>
+        </select>
+
+        <select id="priceFilter">
+            <option value="all">Tous les prix</option>
+            <option value="low">Moins de 20 DT</option>
+            <option value="medium">20 - 40 DT</option>
+            <option value="high">Plus de 40 DT</option>
+        </select>
+    </div>
+
+    <!-- ALL 35 PRODUCTS -->
+    <div class="products-grid" id="productsGrid">
+
+        <!-- PORTEFEUILLES (5) -->
+        <article class="product-card" data-id="1" data-name="Portefeuille Élégant Rose" data-price="25" data-category="portefeuilles">
+            <div class="product-image">
+                <span class="product-tag">NEW</span>
+                <img src="sacmain2.jpg" alt="Portefeuille Élégant Rose">
+            </div>
+            <div class="product-info">
+                <span class="product-category">Portefeuilles</span>
+                <h3>Portefeuille Élégant Rose</h3>
+                <p class="product-price">25 DT</p>
+                <button class="add-to-cart" data-id="1">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="2" data-name="Portefeuille Classique" data-price="22" data-category="portefeuilles">
+            <div class="product-image"><img src="sacmain3.jpg" alt="Portefeuille Classique"></div>
+            <div class="product-info">
+                <span class="product-category">Portefeuilles</span>
+                <h3>Portefeuille Classique</h3>
+                <p class="product-price">22 DT</p>
+                <button class="add-to-cart" data-id="2">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="3" data-name="Portefeuille Beige" data-price="28" data-category="portefeuilles">
+            <div class="product-image"><img src="sacmain4.jpg" alt="Portefeuille Beige"></div>
+            <div class="product-info">
+                <span class="product-category">Portefeuilles</span>
+                <h3>Portefeuille Beige</h3>
+                <p class="product-price">28 DT</p>
+                <button class="add-to-cart" data-id="3">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="4" data-name="Portefeuille Mini Chic" data-price="18" data-category="portefeuilles">
+            <div class="product-image"><img src="sacmain5.jpg" alt="Portefeuille Mini Chic"></div>
+            <div class="product-info">
+                <span class="product-category">Portefeuilles</span>
+                <h3>Portefeuille Mini Chic</h3>
+                <p class="product-price">18 DT</p>
+                <button class="add-to-cart" data-id="4">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="5" data-name="Portefeuille Fashion" data-price="30" data-category="portefeuilles">
+            <div class="product-image"><img src="sacmain1.jpg" alt="Portefeuille Fashion"></div>
+            <div class="product-info">
+                <span class="product-category">Portefeuilles</span>
+                <h3>Portefeuille Fashion</h3>
+                <p class="product-price">30 DT</p>
+                <button class="add-to-cart" data-id="5">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <!-- HANDBAGS (8) -->
+        <article class="product-card" data-id="6" data-name="Sac à Main Élégant" data-price="65" data-category="handbags">
+            <div class="product-image">
+                <span class="product-tag">BEST SELLER</span>
+                <img src="sac2.jpg" alt="Sac à Main Élégant">
+            </div>
+            <div class="product-info">
+                <span class="product-category">Handbags</span>
+                <h3>Sac à Main Élégant</h3>
+                <p class="product-price">65 DT</p>
+                <button class="add-to-cart" data-id="6">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="7" data-name="Sac Mini Beige" data-price="55" data-category="handbags">
+            <div class="product-image"><img src="sac3.jpg" alt="Sac Mini Beige"></div>
+            <div class="product-info">
+                <span class="product-category">Handbags</span>
+                <h3>Sac Mini Beige</h3>
+                <p class="product-price">55 DT</p>
+                <button class="add-to-cart" data-id="7">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="8" data-name="Sac à Main Noir" data-price="70" data-category="handbags">
+            <div class="product-image"><img src="sac4.jpg" alt="Sac à Main Noir"></div>
+            <div class="product-info">
+                <span class="product-category">Handbags</span>
+                <h3>Sac à Main Noir</h3>
+                <p class="product-price">70 DT</p>
+                <button class="add-to-cart" data-id="8">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="9" data-name="Sac Bandoulière" data-price="48" data-category="handbags">
+            <div class="product-image"><img src="sac5.jpg" alt="Sac Bandoulière"></div>
+            <div class="product-info">
+                <span class="product-category">Handbags</span>
+                <h3>Sac Bandoulière</h3>
+                <p class="product-price">48 DT</p>
+                <button class="add-to-cart" data-id="9">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="10" data-name="Sac à Main Rose" data-price="60" data-category="handbags">
+            <div class="product-image"><img src="sac6.jpg" alt="Sac à Main Rose"></div>
+            <div class="product-info">
+                <span class="product-category">Handbags</span>
+                <h3>Sac à Main Rose</h3>
+                <p class="product-price">60 DT</p>
+                <button class="add-to-cart" data-id="10">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="11" data-name="Sac Chic Marron" data-price="75" data-category="handbags">
+            <div class="product-image"><img src="sac1.jpg" alt="Sac Chic Marron"></div>
+            <div class="product-info">
+                <span class="product-category">Handbags</span>
+                <h3>Sac Chic Marron</h3>
+                <p class="product-price">75 DT</p>
+                <button class="add-to-cart" data-id="11">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="12" data-name="Sac Mini Fashion" data-price="45" data-category="handbags">
+            <div class="product-image"><img src="sac7.jpg" alt="Sac Mini Fashion"></div>
+            <div class="product-info">
+                <span class="product-category">Handbags</span>
+                <h3>Sac Mini Fashion</h3>
+                <p class="product-price">45 DT</p>
+                <button class="add-to-cart" data-id="12">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="13" data-name="Sac à Main Premium" data-price="85" data-category="handbags">
+            <div class="product-image"><img src="sac8.jpg" alt="Sac à Main Premium"></div>
+            <div class="product-info">
+                <span class="product-category">Handbags</span>
+                <h3>Sac à Main Premium</h3>
+                <p class="product-price">85 DT</p>
+                <button class="add-to-cart" data-id="13">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <!-- SUNGLASSES (5) -->
+        <article class="product-card" data-id="14" data-name="Lunettes Soleil Chic" data-price="35" data-category="lunettes">
+            <div class="product-image">
+                <span class="product-tag">NEW</span>
+                <img src="lunette1.jpg" alt="Lunettes Soleil Chic">
+            </div>
+            <div class="product-info">
+                <span class="product-category">Lunettes</span>
+                <h3>Lunettes Soleil Chic</h3>
+                <p class="product-price">35 DT</p>
+                <button class="add-to-cart" data-id="14">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="15" data-name="Lunettes Vintage" data-price="28" data-category="lunettes">
+            <div class="product-image"><img src="lunett2.jpg" alt="Lunettes Vintage"></div>
+            <div class="product-info">
+                <span class="product-category">Lunettes</span>
+                <h3>Lunettes Vintage</h3>
+                <p class="product-price">28 DT</p>
+                <button class="add-to-cart" data-id="15">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="16" data-name="Lunettes Cat Eye" data-price="32" data-category="lunettes">
+            <div class="product-image"><img src="lunette3.jpg" alt="Lunettes Cat Eye"></div>
+            <div class="product-info">
+                <span class="product-category">Lunettes</span>
+                <h3>Lunettes Cat Eye</h3>
+                <p class="product-price">32 DT</p>
+                <button class="add-to-cart" data-id="16">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="17" data-name="Lunettes Oversize" data-price="40" data-category="lunettes">
+            <div class="product-image"><img src="lunette4.jpg" alt="Lunettes Oversize"></div>
+            <div class="product-info">
+                <span class="product-category">Lunettes</span>
+                <h3>Lunettes Oversize</h3>
+                <p class="product-price">40 DT</p>
+                <button class="add-to-cart" data-id="17">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="18" data-name="Lunettes Colorées" data-price="29" data-category="lunettes">
+            <div class="product-image"><img src="lunette5.jpg" alt="Lunettes Colorées"></div>
+            <div class="product-info">
+                <span class="product-category">Lunettes</span>
+                <h3>Lunettes Colorées</h3>
+                <p class="product-price">29 DT</p>
+                <button class="add-to-cart" data-id="18">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <!-- HAIR ACCESSORIES (4) -->
+        <article class="product-card" data-id="19" data-name="Pince Cheveux Élégante" data-price="12" data-category="cheveux">
+            <div class="product-image"><img src="exchev2.jpg" alt="Pince Cheveux Élégante"></div>
+            <div class="product-info">
+                <span class="product-category">Accessoires cheveux</span>
+                <h3>Pince Cheveux Élégante</h3>
+                <p class="product-price">12 DT</p>
+                <button class="add-to-cart" data-id="19">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="20" data-name="Serre-tête Satin" data-price="15" data-category="cheveux">
+            <div class="product-image"><img src="exchev3.jpg" alt="Serre-tête Satin"></div>
+            <div class="product-info">
+                <span class="product-category">Accessoires cheveux</span>
+                <h3>Serre-tête Satin</h3>
+                <p class="product-price">15 DT</p>
+                <button class="add-to-cart" data-id="20">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="21" data-name="Chouchou Velours" data-price="8" data-category="cheveux">
+            <div class="product-image"><img src="exchev4.jpg" alt="Chouchou Velours"></div>
+            <div class="product-info">
+                <span class="product-category">Accessoires cheveux</span>
+                <h3>Chouchou Velours</h3>
+                <p class="product-price">8 DT</p>
+                <button class="add-to-cart" data-id="21">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="22" data-name="Barrette Dorée" data-price="10" data-category="cheveux">
+            <div class="product-image"><img src="exchev1.jpg" alt="Barrette Dorée"></div>
+            <div class="product-info">
+                <span class="product-category">Accessoires cheveux</span>
+                <h3>Barrette Dorée</h3>
+                <p class="product-price">10 DT</p>
+                <button class="add-to-cart" data-id="22">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <!-- JEWELRY (3) -->
+        <article class="product-card" data-id="23" data-name="Bracelet Doré" data-price="18" data-category="bijoux">
+            <div class="product-image"><img src="exmain1.jpg" alt="Bracelet Doré"></div>
+            <div class="product-info">
+                <span class="product-category">Bijoux</span>
+                <h3>Bracelet Doré</h3>
+                <p class="product-price">18 DT</p>
+                <button class="add-to-cart" data-id="23">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="24" data-name="Bague Élégante" data-price="15" data-category="bijoux">
+            <div class="product-image"><img src="exmain2.jpg" alt="Bague Élégante"></div>
+            <div class="product-info">
+                <span class="product-category">Bijoux</span>
+                <h3>Bague Élégante</h3>
+                <p class="product-price">15 DT</p>
+                <button class="add-to-cart" data-id="24">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="25" data-name="Bracelet Perles" data-price="20" data-category="bijoux">
+            <div class="product-image"><img src="exmain3.jpg" alt="Bracelet Perles"></div>
+            <div class="product-info">
+                <span class="product-category">Bijoux</span>
+                <h3>Bracelet Perles</h3>
+                <p class="product-price">20 DT</p>
+                <button class="add-to-cart" data-id="25">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <!-- SCARVES (4) -->
+        <article class="product-card" data-id="26" data-name="Foulard Satin Rose" data-price="22" data-category="foulards">
+            <div class="product-image"><img src="chel1.jpg" alt="Foulard Satin Rose"></div>
+            <div class="product-info">
+                <span class="product-category">Écharpes & Foulards</span>
+                <h3>Foulard Satin Rose</h3>
+                <p class="product-price">22 DT</p>
+                <button class="add-to-cart" data-id="26">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="27" data-name="Écharpe Beige" data-price="30" data-category="foulards">
+            <div class="product-image"><img src="chel2.jpg" alt="Écharpe Beige"></div>
+            <div class="product-info">
+                <span class="product-category">Écharpes & Foulards</span>
+                <h3>Écharpe Beige</h3>
+                <p class="product-price">30 DT</p>
+                <button class="add-to-cart" data-id="27">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="28" data-name="Foulard Imprimé" data-price="25" data-category="foulards">
+            <div class="product-image"><img src="chel3.jpg" alt="Foulard Imprimé"></div>
+            <div class="product-info">
+                <span class="product-category">Écharpes & Foulards</span>
+                <h3>Foulard Imprimé</h3>
+                <p class="product-price">25 DT</p>
+                <button class="add-to-cart" data-id="28">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="29" data-name="Foulard Élégant" data-price="28" data-category="foulards">
+            <div class="product-image"><img src="chel4.jpg" alt="Foulard Élégant"></div>
+            <div class="product-info">
+                <span class="product-category">Écharpes & Foulards</span>
+                <h3>Foulard Élégant</h3>
+                <p class="product-price">28 DT</p>
+                <button class="add-to-cart" data-id="29">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <!-- BELTS (3) -->
+        <article class="product-card" data-id="30" data-name="Ceinture Classique" data-price="24" data-category="ceintures">
+            <div class="product-image"><img src="seb1.jpg" alt="Ceinture Classique"></div>
+            <div class="product-info">
+                <span class="product-category">Ceintures</span>
+                <h3>Ceinture Classique</h3>
+                <p class="product-price">24 DT</p>
+                <button class="add-to-cart" data-id="30">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="31" data-name="Ceinture Fashion" data-price="28" data-category="ceintures">
+            <div class="product-image"><img src="seb2.jpg" alt="Ceinture Fashion"></div>
+            <div class="product-info">
+                <span class="product-category">Ceintures</span>
+                <h3>Ceinture Fashion</h3>
+                <p class="product-price">28 DT</p>
+                <button class="add-to-cart" data-id="31">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="32" data-name="Ceinture Dorée" data-price="32" data-category="ceintures">
+            <div class="product-image"><img src="seb3.jpg" alt="Ceinture Dorée"></div>
+            <div class="product-info">
+                <span class="product-category">Ceintures</span>
+                <h3>Ceinture Dorée</h3>
+                <p class="product-price">32 DT</p>
+                <button class="add-to-cart" data-id="32">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <!-- WATCHES (3) -->
+        <article class="product-card" data-id="33" data-name="Montre Chic" data-price="50" data-category="montres">
+            <div class="product-image">
+                <span class="product-tag">NEW</span>
+                <img src="mon1.jpg" alt="Montre Chic">
+            </div>
+            <div class="product-info">
+                <span class="product-category">Montres</span>
+                <h3>Montre Chic</h3>
+                <p class="product-price">50 DT</p>
+                <button class="add-to-cart" data-id="33">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="34" data-name="Montre Élégante" data-price="65" data-category="montres">
+            <div class="product-image"><img src="mon2.jpg" alt="Montre Élégante"></div>
+            <div class="product-info">
+                <span class="product-category">Montres</span>
+                <h3>Montre Élégante</h3>
+                <p class="product-price">65 DT</p>
+                <button class="add-to-cart" data-id="34">Ajouter au panier</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-id="35" data-name="Montre Minimaliste" data-price="45" data-category="montres">
+            <div class="product-image"><img src="mon3.jpg" alt="Montre Minimaliste"></div>
+            <div class="product-info">
+                <span class="product-category">Montres</span>
+                <h3>Montre Minimaliste</h3>
+                <p class="product-price">45 DT</p>
+                <button class="add-to-cart" data-id="35">Ajouter au panier</button>
+            </div>
+        </article>
+
+    </div>
+</main>
+
+<!-- ================= PROMOTION ================= -->
+<section class="offers-section" id="offers">
+    <div class="offer-content">
+        <span>OFFRES SPÉCIALES</span>
+        <h2>Un style unique, des détails précieux.</h2>
+        <p>
+            Découvrez notre sélection d'accessoires
+            et trouvez vos nouveaux coups de cœur.
+        </p>
+        <a href="#products">Découvrir les offres</a>
+    </div>
+
+    <div class="offer-image">
+        <img src="offre.jpg" alt="Promotion LAVERA">
+    </div>
+</section>
+
+<!-- ================= ACCOUNT MODAL ================= -->
+<div class="modal" id="accountModal">
+    <div class="modal-content">
+        <button class="close-modal" id="closeAccount">×</button>
+        <span class="modal-label">BIENVENUE CHEZ LAVERA</span>
+        <h2>Créer mon compte</h2>
+        <p>Rejoignez notre boutique et profitez de votre expérience.</p>
+
+        <form id="accountForm">
+            <label>Nom complet</label>
+            <input type="text" id="accountName" placeholder="Votre nom complet" required>
+
+            <label>Email</label>
+            <input type="email" id="accountEmail" placeholder="Votre adresse email" required>
+
+            <label>Téléphone</label>
+            <input type="tel" id="accountPhone" placeholder="Votre numéro" required>
+
+            <label>Mot de passe</label>
+            <input type="password" id="accountPassword" placeholder="Mot de passe" required minlength="6">
+
+            <button type="submit" class="form-btn">Créer mon compte</button>
+        </form>
+    </div>
+</div>
+
+<!-- ================= SHOPPING CART ================= -->
+<aside class="cart-sidebar closed" id="cartSidebar">
+    <div class="cart-header">
+        <div>
+            <span>VOTRE SÉLECTION</span>
+            <h2>Mon panier 🛍️</h2>
+        </div>
+        <button id="closeCart" class="close-cart">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+        <div class="empty-cart">
+            <span>🛍️</span>
+            <h3>Votre panier est vide</h3>
+            <p>Ajoutez vos articles préférés.</p>
+        </div>
+    </div>
+
+    <div class="cart-footer">
+        <div class="cart-summary">
+            <p>Sous-total</p>
+            <strong id="subtotal">0.00 DT</strong>
+        </div>
+
+        <div class="cart-summary">
+            <p>Livraison</p>
+            <strong id="delivery">À confirmer</strong>
+        </div>
+
+        <div class="cart-total">
+            <span>Total commande</span>
+            <strong id="cartTotal">0.00 DT</strong>
+        </div>
+
+        <button class="checkout-btn" id="checkoutBtn">Passer commande</button>
+        <button class="clear-cart-btn" id="clearCart">Vider panier</button>
+        <button class="continue-shopping" id="continueShopping">Continuer mes achats</button>
+    </div>
+</aside>
+
+<!-- ================= CHECKOUT MODAL ================= -->
+<div class="modal" id="checkoutModal">
+    <div class="modal-content checkout-content">
+        <button class="close-modal" id="closeCheckout">×</button>
+        <span class="modal-label">FINALISATION</span>
+        <h2>Passer votre commande</h2>
+        <p>Veuillez remplir vos informations personnelles.</p>
+
+        <form id="checkoutForm">
+            <label>Nom complet</label>
+            <input type="text" id="customerName" placeholder="Votre nom complet" required>
+
+            <label>Téléphone</label>
+            <input type="tel" id="customerPhone" placeholder="Votre numéro de téléphone" required>
+
+            <label>Email</label>
+            <input type="email" id="customerEmail" placeholder="Votre email" required>
+
+            <label>Adresse de livraison</label>
+            <input type="text" id="customerAddress" placeholder="Votre adresse complète" required>
+
+            <label>Ville</label>
+            <input type="text" id="customerCity" placeholder="Votre ville" required>
+
+            <label>Mode de paiement</label>
+            <select id="paymentMethod" required>
+                <option value="">Choisir une méthode</option>
+                <option value="cash">Paiement en espèces à la livraison</option>
+                <option value="card">Carte bancaire (simulation)</option>
+            </select>
+
+            <div id="cardFields" class="card-fields">
+                <label>Nom sur la carte</label>
+                <input type="text" id="cardName" placeholder="Nom du titulaire">
+
+                <label>Numéro de carte</label>
+                <input type="text" id="cardNumber" placeholder="Numéro de carte" maxlength="19">
+
+                <label>Date d'expiration</label>
+                <input type="text" id="cardExpiry" placeholder="MM/AA" maxlength="5">
+
+                <label>CVV</label>
+                <input type="password" id="cardCVV" placeholder="CVV" maxlength="4">
+            </div>
+
+            <div class="order-total">
+                <span>Total à payer :</span>
+                <strong id="checkoutTotal">0.00 DT</strong>
+            </div>
+
+            <button type="submit" class="form-btn">Confirmer ma commande</button>
+        </form>
+    </div>
+</div>
+
+<!-- ================= SUCCESS MODAL ================= -->
+<div class="modal" id="successModal">
+    <div class="modal-content success-content">
+        <span class="success-icon">✓</span>
+        <h2>Commande confirmée !</h2>
+        <p>
+            Merci pour votre confiance.
+            Votre commande a été enregistrée avec succès.
+        </p>
+
+        <button class="form-btn" id="closeSuccess">Continuer</button>
+
+        <p>
+            Souhaitez-vous créer un compte pour faciliter
+            vos prochains achats ?
+        </p>
+
+        <button class="form-btn" id="createAccountAfterOrder">Créer mon compte</button>
+        <button class="continue-shopping" id="skipAccount">Non merci, continuer sans compte</button>
+    </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer" id="contact">
+    <div class="footer-logo">
+        <h2>LAVERA<span>.</span></h2>
+        <p>ACCESSORIES & STYLE</p>
+        <p>L'élégance se trouve dans les détails.</p>
+    </div>
+
+    <div class="footer-links">
+        <h3>Navigation</h3>
+        <a href="#home">Accueil</a>
+        <a href="#categories">Catégories</a>
+        <a href="#products">Nos articles</a>
+        <a href="#offers">Promotions</a>
+    </div>
+
+    <div class="footer-links">
+        <h3>Informations</h3>
+        <a href="#contact">À propos</a>
+        <a href="#contact">Livraison</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-social">
+        <h3>Suivez-nous</h3>
+        <p>Instagram | Facebook | TikTok</p>
+        <p>Bienvenue chez LAVERA ❤️</p>
+    </div>
+
+    <div class="copyright">
+        <p>© 2026 LAVERA. Tous droits réservés.</p>
+    </div>
+</footer>
+
+</body>
+</html>
