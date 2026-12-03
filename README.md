@@ -2,15 +2,15 @@
 
 ### Boutique en ligne | Mode & Accessoires
 
-\<p align="center">   \*\*L'élégance dans chaque détail.\*\* \</p>
+**L'élégance dans chaque détail.**
 
 ---
 
 ## 1. Présentation du projet
 
-**LAVERA** est une boutique en ligne dédiée à la vente d'accessoires de mode. Ce projet consiste à développer une interface e-commerce moderne, élégante et interactive, offrant aux utilisateurs une expérience de navigation et d'achat simple et agréable.
+**LAVERA** est une boutique en ligne spécialisée dans la vente d'accessoires de mode. Ce projet consiste à développer une interface e-commerce moderne, élégante et interactive, offrant aux utilisateurs une expérience de navigation et d'achat simple et agréable.
 
-L'objectif principal est de mettre en pratique les technologies du développement web front-end à travers la réalisation d'une boutique en ligne fonctionnelle.
+L'objectif principal est de mettre en pratique les technologies du développement web front-end à travers la création d'une boutique en ligne fonctionnelle.
 
 ## 2. Identité visuelle
 
@@ -22,17 +22,17 @@ Le design associe une présentation soignée des produits à une palette de coul
 
 La boutique propose **35 articles**, répartis en huit catégories :
 
-| Catégorie                | Nombre de produits |
-| ------------------------ | -----------------: |
-| Portefeuilles            |                  5 |
-| Sacs à main              |                  8 |
-| Lunettes de soleil       |                  5 |
-| Accessoires pour cheveux |                  4 |
-| Bijoux                   |                  3 |
-| Foulards                 |                  4 |
-| Ceintures                |                  3 |
-| Montres                  |                  3 |
-| **Total**                |             **35** |
+| Catégorie | Nombre de produits |
+|:--|--:|
+| Portefeuilles | 5 |
+| Sacs à main | 8 |
+| Lunettes de soleil | 5 |
+| Accessoires pour cheveux | 4 |
+| Bijoux | 3 |
+| Foulards | 4 |
+| Ceintures | 3 |
+| Montres | 3 |
+| **Total** | **35** |
 
 ## 4. Fonctionnalités principales
 
@@ -46,18 +46,18 @@ Le site propose plusieurs fonctionnalités interactives :
 - **Calcul automatique :** mise à jour du sous-total et du montant total.
 - **Création de compte :** formulaire d'inscription utilisateur.
 - **Passage de commande :** formulaire de saisie des informations du client.
-- **Sauvegarde locale :** conservation des données du panier et des commandes de démonstration grâce à LocalStorage.
+- **Sauvegarde locale :** conservation des données du panier et des informations de démonstration grâce à LocalStorage.
 
 ## 5. Technologies utilisées
 
-| Technologie  | Utilisation                                           |
-| ------------ | ----------------------------------------------------- |
-| HTML5        | Structure et organisation du contenu                  |
-| CSS3         | Mise en forme et conception visuelle                  |
-| JavaScript   | Gestion des interactions et fonctionnalités           |
-| LocalStorage | Stockage local des données                            |
-| GitHub       | Hébergement du code source et suivi des modifications |
-| GitHub Pages | Publication du site web                               |
+| Technologie | Utilisation |
+|:--|:--|
+| HTML5 | Structure et organisation du contenu |
+| CSS3 | Mise en forme et conception visuelle |
+| JavaScript | Gestion des interactions et fonctionnalités |
+| LocalStorage | Stockage local des données |
+| GitHub | Hébergement du code source et suivi des modifications |
+| GitHub Pages | Publication du site web |
 
 ## 6. Structure du projet
 
@@ -75,11 +75,11 @@ Le site est publié avec **GitHub Pages** et accessible à l'adresse suivante :
 
 **Lien du site :**
 
-[https://amanisafsafi74-dotcom.github.io/amani-safsafi-lavera/](https://amanisafsafi74-dotcom.github.io/amani-safsafi-lavera/)
+[Découvrir LAVERA](https://amanisafsafi74-dotcom.github.io/amani-safsafi-lavera/)
 
 **Dépôt GitHub :**
 
-[https://github.com/amanisafsafi74-dotcom/amani-safsafi-lavera](https://github.com/amanisafsafi74-dotcom/amani-safsafi-lavera)
+[Consulter le code source sur GitHub](https://github.com/amanisafsafi74-dotcom/amani-safsafi-lavera)
 
 ## 8. Objectifs pédagogiques
 
@@ -99,7 +99,7 @@ Cette version est une démonstration front-end. Certaines fonctionnalités pourr
 
 - Intégration d'un backend.
 - Connexion à une base de données.
-- Authentification sécurisée des utilisateurs.
+- Mise en place d'une authentification sécurisée des utilisateurs.
 - Intégration d'un véritable système de paiement en ligne.
 - Gestion et suivi des commandes.
 
@@ -111,10 +111,6 @@ Projet académique de développement web front-end.
 
 ---
 
-\<p align="center">
-
-**LAVERA**
+### LAVERA
 
 *More than a brand, a lifestyle.*
-
-\</p>
